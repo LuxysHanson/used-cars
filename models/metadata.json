@@ -1,10 +1,10 @@
 {
   "bounds": {
     "price": {
-      "min": 1.0,
+      "min": 500.0,
       "max": 100000.0,
-      "p01": 200.0,
-      "p99": 36282.74999999994
+      "p01": 500.0,
+      "p99": 36900.0
     },
     "powerPS": {
       "min": 60.0,
@@ -26,9 +26,9 @@
     },
     "age": {
       "min": 6.0,
-      "max": 50.0,
+      "max": 45.0,
       "p01": 8.0,
-      "p99": 38.0
+      "p99": 37.0
     }
   },
   "categories": {
@@ -253,7 +253,6 @@
       "scirocco",
       "seicento",
       "serie_2",
-      "serie_3",
       "sharan",
       "signum",
       "sirion",
@@ -367,6 +366,6 @@
     "regressor__iterations": 1000,
     "regressor__learning_rate": 0.1
   },
-  "best_cv_score": -2462.2628861508033,
-  "test_rmse": 2316.0727166291254
+  "best_cv_score": -2392.045780552187,
+  "test_rmse": 2306.475801752039
 }

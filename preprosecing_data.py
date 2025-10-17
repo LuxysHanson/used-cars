@@ -53,8 +53,8 @@ df_clean = df_clean.query("gearbox != 'andere'")
 current_year = datetime.now().year
 df_clean['age'] = current_year - df_clean['yearOfRegistration']
 
-# Ограничение по возрасту автомобиля текущий год и промежуток 50 лет
-mask_year = df_clean['yearOfRegistration'].between(current_year - 50, current_year)
+# Ограничение по возрасту автомобиля текущий год и промежуток 45 лет
+mask_year = df_clean['yearOfRegistration'].between(current_year - 45, current_year)
 df_clean = df_clean[mask_year]
 
 print(f"Размер после фильтра по возрасту: {df_clean.shape}\n")
@@ -64,8 +64,8 @@ df_clean = df_clean[df_clean['powerPS'].between(60, 630)]
 
 print(f"Размер после фильтра по мощности: {df_clean.shape}\n")
 
-# По цене автомобиля органичения - от 1 и до 150 000
-df_clean = df_clean[df_clean['price'].between(1, 100_000)]
+# По цене автомобиля органичения - от 500 и до 100 000
+df_clean = df_clean[df_clean['price'].between(500, 100_000)]
 
 print(f"Размер после фильтра по цене: {df_clean.shape}\n")
 
